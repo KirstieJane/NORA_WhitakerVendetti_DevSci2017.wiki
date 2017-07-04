@@ -10,4 +10,4 @@ There are three 4D maps:
 * [Cope 2](https://github.com/KirstieJane/NORA_WhitakerVendetti_DevSci2017/blob/master/DATA/REGISTERED_INDIV_STATISTICAL_MAPS/cope2_filtered_func_data.nii.gz) corresponds to a test of activation on analogy trials compared to baseline
 * [Cope 4](https://github.com/KirstieJane/NORA_WhitakerVendetti_DevSci2017/blob/master/DATA/REGISTERED_INDIV_STATISTICAL_MAPS/cope4_filtered_func_data.nii.gz) corresponds to a test of activation on analogy trials compared to semantic trials
 
-Each 3D map is the average activation for the contrasts described above for each participant across up to 4 runs of the visual analogy task. The maps are 2mm^3 and registered to MNI space.
+Each 3D map is the average activation for the contrasts described above for each participant across up to 4 runs of the visual analogy task. The maps are 2mm<sup>3</sup> and registered to MNI space.
