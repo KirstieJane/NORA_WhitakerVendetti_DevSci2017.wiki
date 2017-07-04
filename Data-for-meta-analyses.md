@@ -1,4 +1,4 @@
-We're very excited to support meta-analyses of studies reasoning development.
+We're very excited to support meta-analyses of studies of reasoning development.
 
 You can find 4D nifti files that represent the input data for our group analyses in the [REGISTERED_INDIV_STATISTICAL_MAPS](https://github.com/KirstieJane/NORA_WhitakerVendetti_DevSci2017/tree/master/DATA/REGISTERED_INDIV_STATISTICAL_MAPS) folder within the [DATA](https://github.com/KirstieJane/NORA_WhitakerVendetti_DevSci2017/tree/master/DATA) directory.
 
